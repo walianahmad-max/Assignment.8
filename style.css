@@ -1,0 +1,746 @@
+/* =====================================================
+   تنظیمات عمومی و رنگ‌های اصلی صفحه
+===================================================== */
+:root {
+  --purple: #745091;
+  --purple-dark: #65427f;
+  --purple-soft: #f2ecf6;
+  --purple-light: #eee5f4;
+  --orange: #e69047;
+  --ink: #111111;
+  --text: #5a5a5e;
+  --muted: #8a858e;
+  --line: #e9e6ea;
+  --white: #ffffff;
+  --page-width: 1376px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* کانتینر عمومی که تمام محتوا را در وسط صفحه نگه می‌دارد */
+.container {
+  width: min(calc(100% - 96px), var(--page-width));
+  margin-inline: auto;
+}
+
+/* =====================================================
+   هیدر
+===================================================== */
+.site-header {
+  height: 86px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.98);
+}
+
+.nav-wrap {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+/* لوگو */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  color: var(--purple-dark);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.brand-mark {
+  position: relative;
+  width: 24px;
+  height: 23px;
+  display: inline-block;
+}
+
+.brand-line {
+  position: absolute;
+  width: 18px;
+  height: 8px;
+  border: 4px solid;
+  border-left-color: transparent;
+  border-radius: 10px;
+  transform: rotate(42deg);
+}
+
+.brand-line-one {
+  top: 1px;
+  left: 0;
+  border-color: var(--orange);
+  border-left-color: transparent;
+}
+
+.brand-line-two {
+  right: 0;
+  bottom: 1px;
+  border-color: var(--purple);
+  border-left-color: transparent;
+}
+
+/* منوی وسط هیدر */
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 38px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.main-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+  color: var(--purple);
+}
+
+.main-nav i {
+  font-size: 9px;
+  color: #777279;
+}
+
+/* دکمه Get started */
+.header-btn,
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: var(--white);
+  background: var(--purple);
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 5px 14px rgba(103, 68, 131, 0.15);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.header-btn {
+  min-width: 128px;
+  height: 42px;
+  padding: 0 20px;
+  font-size: 13px;
+}
+
+.header-btn:hover,
+.primary-btn:hover {
+  background: var(--purple-dark);
+  transform: translateY(-2px);
+}
+
+.menu-btn {
+  display: none;
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* =====================================================
+   بخش Hero
+===================================================== */
+.hero-section {
+  min-height: 650px;
+  padding: 74px 0 70px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 43.5% 56.5%;
+  align-items: center;
+  min-height: 505px;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 2;
+  padding-left: 42px;
+  padding-bottom: 20px;
+}
+
+/* عنوان کوچک بالای تیتر */
+.eyebrow {
+  margin: 0 0 30px;
+  color: #88838b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(54px, 4.55vw, 75px);
+  line-height: 0.97;
+  font-weight: 400;
+  letter-spacing: -3.6px;
+}
+
+.hero-copy h1 em {
+  color: var(--purple);
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hero-description {
+  margin: 34px 0 35px;
+  color: var(--text);
+  font-size: 18px;
+  line-height: 1.58;
+}
+
+.primary-btn {
+  min-height: 43px;
+  padding: 0 20px;
+  font-size: 13px;
+}
+
+/* ساحه عکس سمت راست */
+.hero-visual {
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 24px;
+}
+
+/* نور کم‌رنگ بنفش پشت عکس */
+.visual-glow {
+  position: absolute;
+  z-index: 0;
+  width: 82%;
+  height: 72%;
+  right: 5%;
+  top: 16%;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(197, 149, 223, 0.34) 0%,
+    rgba(218, 183, 234, 0.2) 38%,
+    rgba(255, 255, 255, 0) 75%
+  );
+  filter: blur(14px);
+}
+
+/* اندازه دقیق عکس اصلی؛ فقط عکس را داخل images بگذار */
+.hero-visual img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* =====================================================
+   نوار آمار
+===================================================== */
+.trust-strip {
+  border-top: 1px solid #dfdce0;
+  border-bottom: 1px solid #dfdce0;
+  background: #fbfafb;
+}
+
+.trust-grid {
+  min-height: 84px;
+  display: grid;
+  grid-template-columns: 0.8fr 1fr 1.35fr 1.1fr 1.95fr;
+  align-items: center;
+  column-gap: 40px;
+  padding-left: 42px;
+  padding-right: 42px;
+}
+
+.trust-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.trust-item strong {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.trust-item span {
+  color: #87818a;
+  font-size: 9px;
+  letter-spacing: 0.55px;
+  white-space: nowrap;
+}
+
+/* =====================================================
+   بخش افغانستان
+===================================================== */
+.afghanistan-section {
+  min-height: 308px;
+  background: #f1eaf5;
+  border-top: 1px solid #d8cddd;
+}
+
+.afghanistan-content {
+  padding: 49px 42px 36px;
+}
+
+.afghanistan-content .eyebrow {
+  margin-bottom: 22px;
+}
+
+.afghanistan-intro {
+  margin: 0;
+  color: #343137;
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 600;
+}
+
+.bullet-row {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 34px;
+  row-gap: 9px;
+  margin-top: 19px;
+}
+
+.bullet-row p {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #726c75;
+  font-size: 11px;
+  line-height: 1.25;
+}
+
+.square {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  background: #9f82af;
+}
+
+.contact-line {
+  margin: 24px 0 0;
+  color: #88818b;
+  font-size: 10px;
+}
+
+.contact-line span {
+  margin: 0 9px;
+}
+
+/* ===================================================== */
+/* SECTION 02 : WHY THIS MATTERS                        */
+/* بخش دوم از اینجا شروع می‌شود                          */
+/* ===================================================== */
+.section-two {
+  background: #fff;
+}
+
+.why-section {
+  background: var(--warm);
+  padding: 78px 0 86px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.7fr;
+  gap: 100px;
+  align-items: start;
+}
+
+.why-title h2 {
+  font-size: clamp(38px, 4vw, 58px);
+  line-height: 1.02;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.small-line {
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: var(--purple);
+  margin-top: 27px;
+}
+
+.why-copy {
+  padding-top: 3px;
+  max-width: 750px;
+}
+
+.why-copy p {
+  color: #625d62;
+  font-size: 15px;
+}
+
+.why-copy .why-lead {
+  color: #242124;
+  font-size: 20px;
+  line-height: 1.45;
+  margin-bottom: 25px;
+}
+
+/* ===================================================== */
+/* SECTION 03 : CAPABILITIES                            */
+/* بخش دوم: کارت‌های قابلیت‌ها                           */
+/* ===================================================== */
+.capabilities-section {
+  padding: 74px 0 92px;
+}
+
+.section-heading {
+  font-size: clamp(40px, 4.5vw, 62px);
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  margin-bottom: 48px;
+}
+
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid #cfcacf;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.capability-card {
+  position: relative;
+  min-height: 175px;
+  padding: 34px 30px;
+  background: #fff;
+  border-right: 1px solid #d7d2d7;
+  border-bottom: 1px solid #d7d2d7;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.capability-card:nth-child(3n) {
+  border-right: 0;
+}
+
+.capability-card:nth-child(n + 4) {
+  border-bottom: 0;
+}
+
+.capability-card:hover {
+  background: #faf8fb;
+}
+
+.cap-icon {
+  width: 27px;
+  height: 27px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 7px;
+  background: var(--purple-soft);
+  color: var(--purple);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.capability-card h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.capability-card p {
+  color: #777177;
+  font-size: 13px;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 19px;
+  bottom: 18px;
+  width: 26px;
+  height: 26px;
+  border: 1px solid #cbc6cb;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #777177;
+  font-size: 11px;
+}
+
+/* ===================================================== */
+/* SECTION 04 : INTEGRATION                             */
+/* بخش دوم: اتصال سیستم‌ها و تصویر داشبورد               */
+/* ===================================================== */
+.integration-section {
+  background: var(--warm);
+  padding: 112px 0 130px;
+}
+
+.integration-grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.42fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.integration-copy h2 {
+  font-size: clamp(48px, 5vw, 74px);
+  line-height: 0.98;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  margin-bottom: 28px;
+}
+
+.integration-copy > p:not(.eyebrow) {
+  max-width: 430px;
+  color: #6b656b;
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.integration-list {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 33px;
+  color: #5f595f;
+  font-size: 13px;
+}
+
+.integration-list li::before {
+  content: "▪";
+  color: var(--purple);
+  margin-right: 10px;
+}
+
+.integration-visual {
+  position: relative;
+  padding-top: 82px;
+}
+
+.integration-visual::before {
+  content: "";
+  position: absolute;
+  left: 5%;
+  right: 0;
+  top: 22%;
+  bottom: -2%;
+  background: radial-gradient(circle at 50% 40%, rgba(199, 146, 235, 0.33), transparent 50%),
+              radial-gradient(circle at 82% 72%, rgba(255, 179, 118, 0.25), transparent 35%);
+  filter: blur(28px);
+}
+
+.integration-visual img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 760px;
+  max-height: 500px;
+  object-fit: contain;
+  margin-left: auto;
+}
+
+.mini-apps {
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 4%;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.mini-apps div {
+  min-height: 84px;
+  padding: 10px 6px 13px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 14px 35px rgba(90, 60, 110, 0.08);
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.mini-apps span {
+  font-size: 27px;
+  color: var(--purple);
+}
+
+.mini-apps small {
+  font-size: 7px;
+  letter-spacing: 0.09em;
+  color: #8b858b;
+}
+
+
+/* =====================================================
+   Responsive برای تبلت
+===================================================== */
+@media (max-width: 1100px) {
+  .container {
+    width: min(calc(100% - 48px), var(--page-width));
+  }
+
+  .main-nav {
+    gap: 20px;
+  }
+
+  .hero-copy {
+    padding-left: 10px;
+  }
+
+  .hero-copy h1 {
+    font-size: 58px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .trust-grid {
+    padding: 20px 12px;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 22px;
+  }
+
+  .trust-item span {
+    white-space: normal;
+  }
+
+  .afghanistan-content {
+    padding-inline: 12px;
+  }
+}
+
+/* =====================================================
+   Responsive برای موبایل
+===================================================== */
+@media (max-width: 820px) {
+  .site-header {
+    height: 72px;
+  }
+
+  .main-nav,
+  .header-btn {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero-section {
+    padding: 54px 0 45px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .hero-copy {
+    padding: 0;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(48px, 12vw, 70px);
+    letter-spacing: -2.6px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .hero-visual {
+    min-height: 250px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .hero-visual img {
+    max-width: 100%;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .afghanistan-content {
+    padding-top: 40px;
+  }
+}
+
+@media (max-width: 520px) {
+  .container {
+    width: min(calc(100% - 30px), var(--page-width));
+  }
+
+  .brand-name {
+    font-size: 22px;
+  }
+
+  .hero-copy h1 {
+    font-size: 48px;
+  }
+
+  .hero-description {
+    margin-top: 26px;
+    font-size: 15px;
+  }
+
+  .primary-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .afghanistan-intro {
+    font-size: 14px;
+  }
+}
