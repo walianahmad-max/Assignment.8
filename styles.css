@@ -1,0 +1,1184 @@
+
+/* GENERAL SETTINGS                                       */
+/* تنظیمات عمومی تمام صفحه                                */
+
+
+:root {
+  --purple: #765493;
+  --purple-dark: #65447f;
+  --purple-light: #eee8f3;
+
+  --black: #191719;
+  --text: #454045;
+  --muted: #777177;
+
+  --border: #d8d4d8;
+  --white: #ffffff;
+  --warm-bg: #f7f5f3;
+  --lavender-bg: #f1eaf5;
+
+  --container-width: 1230px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  color: var(--black);
+  background: var(--white);
+  line-height: 1.55;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(calc(100% - 64px), var(--container-width));
+  margin-inline: auto;
+}
+
+/* نوشته کوچک بالای عنوان هر بخش */
+.section-label {
+  margin-bottom: 22px;
+  color: #918b91;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+/* تنظیم عمومی دکمه‌ها */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 42px;
+  padding: 10px 20px;
+
+  border: 1px solid transparent;
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-purple {
+  color: var(--white);
+  background: var(--purple);
+  box-shadow: 0 8px 20px rgba(118, 84, 147, 0.16);
+}
+
+.button-purple:hover {
+  background: var(--purple-dark);
+}
+
+.button-outline {
+  color: #302c30;
+  background: var(--white);
+  border-color: #bdb8bd;
+}
+
+.button-outline:hover {
+  border-color: var(--purple);
+  color: var(--purple);
+}
+
+
+
+/* SECTION 01 - HEADER / NAVIGATION                       */
+
+
+.site-header {
+  height: 78px;
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 2px solid #eee8f2;
+  border-bottom: 1px solid #e8e4e8;
+}
+
+.navigation {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-symbol {
+  color: #e29a43;
+  font-size: 31px;
+  line-height: 1;
+  transform: rotate(-14deg);
+}
+
+.logo-text {
+  color: #6d4c89;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.main-menu {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  margin-left: auto;
+  margin-right: 70px;
+}
+
+.main-menu a {
+  color: #282428;
+  font-size: 14px;
+  font-weight: 600;
+}
+.main-menu a:hover{
+  color: var(--purple);
+}
+
+.main-menu a span {
+  margin-left: 3px;
+  color: #807a80;
+}
+
+.header-button {
+  min-height: 40px;
+}
+
+
+/* ====================================================== */
+/* SECTION 01 - HERO                                      */
+/* ====================================================== */
+
+.hero-section {
+  padding: 110px 0 116px;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 0.83fr 1.3fr;
+  align-items: center;
+  gap: 68px;
+}
+
+.hero-content h1 {
+  margin-bottom: 36px;
+  font-size: clamp(48px, 5vw, 75px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.047em;
+}
+
+.hero-content h1 em {
+  color: var(--purple);
+  font-weight: 400;
+}
+
+.hero-description {
+  max-width: 505px;
+  margin-bottom: 32px;
+  color: #625d62;
+  font-size: 18px;
+}
+
+.hero-image {
+  position: relative;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  inset: 14% 2% 6% 14%;
+  background:
+    radial-gradient(circle at 53% 42%, rgba(190, 144, 230, 0.33), transparent 54%),
+    radial-gradient(circle at 80% 75%, rgba(255, 184, 111, 0.27), transparent 42%);
+  filter: blur(27px);
+}
+
+.hero-image img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 760px;
+  max-height: 530px;
+  object-fit: contain;
+}
+
+
+/* ====================================================== */
+/* SECTION 01 - TRUST NUMBERS                             */
+/* ====================================================== */
+
+.trust-section {
+  padding: 23px 0 21px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 26px;
+}
+
+.trust-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.trust-item strong {
+  font-size: 15px;
+}
+
+.trust-item span {
+  color: #8a848a;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+}
+
+
+/* ====================================================== */
+/* SECTION 01 - AFGHANISTAN INFORMATION                  */
+/* ====================================================== */
+
+.afghanistan-section {
+  padding: 50px 0 47px;
+  background: var(--lavender-bg);
+}
+
+.afghanistan-description {
+  max-width: 1060px;
+  margin-bottom: 19px;
+  color: #433d43;
+  font-size: 16px;
+}
+
+.afghanistan-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  color: #6b646b;
+  font-size: 13px;
+}
+
+.contact-details {
+  margin-top: 18px;
+  color: #8b858b;
+  font-size: 11px;
+}
+
+
+
+
+/* ====================================================== */
+/* SECTION 02 - WHY THIS MATTERS                          */
+/* ====================================================== */
+
+.why-section {
+  padding: 78px 0 85px;
+  background: var(--warm-bg);
+}
+
+.why-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.7fr;
+  align-items: start;
+  gap: 100px;
+}
+
+.why-heading h2 {
+  font-size: clamp(38px, 4vw, 58px);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.purple-line {
+  display: block;
+  width: 40px;
+  height: 2px;
+  margin-top: 27px;
+  background: var(--purple);
+}
+
+.why-text {
+  max-width: 760px;
+  padding-top: 2px;
+}
+
+.why-main-text {
+  margin-bottom: 24px;
+  color: #282428;
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+.why-small-text {
+  color: #666066;
+  font-size: 15px;
+}
+
+
+/* ====================================================== */
+/* SECTION 02 - CAPABILITIES                              */
+/* ====================================================== */
+
+.capabilities-section {
+  padding: 74px 0 92px;
+  background: var(--white);
+}
+
+.large-section-title {
+  margin-bottom: 47px;
+  font-size: clamp(40px, 4.5vw, 61px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  overflow: hidden;
+  border: 1px solid #cbc7cb;
+  border-radius: 15px;
+}
+
+.capability-card {
+  position: relative;
+  min-height: 174px;
+  padding: 32px 29px;
+  background: var(--white);
+}
+
+.capability-card:not(:nth-child(3n)) {
+  border-right: 1px solid #d7d3d7;
+}
+
+.capability-card:nth-child(-n + 3) {
+  border-bottom: 1px solid #d7d3d7;
+}
+
+.capability-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin-bottom: 18px;
+  color: var(--purple);
+  background: var(--purple-light);
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.capability-card h3 {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.capability-card p {
+  color: #777177;
+  font-size: 12px;
+}
+
+.round-arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border: 1px solid #cbc7cb;
+  border-radius: 50%;
+  color: #6e686e;
+  font-size: 11px;
+}
+
+
+/* ====================================================== */
+/* SECTION 02 - INTEGRATION                               */
+/* ====================================================== */
+
+.integration-section {
+  padding: 105px 0 112px;
+  background: var(--warm-bg);
+}
+
+.integration-layout {
+  display: grid;
+  grid-template-columns: 0.75fr 1.4fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.integration-content h2 {
+  margin-bottom: 27px;
+  font-size: clamp(43px, 4.5vw, 62px);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+
+.integration-content h2 em {
+  color: var(--purple);
+  font-weight: 400;
+}
+
+.integration-description {
+  max-width: 445px;
+  margin-bottom: 24px;
+  color: #666066;
+  font-size: 15px;
+}
+
+.integration-list {
+  margin: 0 0 31px 18px;
+  color: #666066;
+  font-size: 13px;
+}
+
+.integration-list li {
+  margin-bottom: 10px;
+  padding-left: 2px;
+}
+
+/* دکمه Start a project */
+.start-project-button {
+  min-height: 42px;
+  padding: 11px 19px;
+  border: 1px solid #b8b3b8;
+  border-radius: 999px;
+  background: var(--white);
+}
+
+.integration-image {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.integration-image img {
+  width: 100%;
+  max-width: 780px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ====================================================== */
+/* SECTION 03 - REAL NUMBERS                              */
+/* ====================================================== */
+
+.numbers-section {
+  padding: 80px 0 88px;
+  background: var(--white);
+}
+
+.numbers-title {
+  margin-bottom: 46px;
+  font-size: clamp(39px, 4.2vw, 58px);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.numbers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  overflow: hidden;
+  border: 1px solid #c9c5c9;
+  border-radius: 16px;
+}
+
+.number-card {
+  min-height: 158px;
+  padding: 28px 29px 24px;
+  background: var(--white);
+}
+
+.number-card:not(:last-child) {
+  border-right: 1px solid #d5d1d5;
+}
+
+.number-card strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--purple);
+  font-size: clamp(42px, 4vw, 57px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.number-card span {
+  display: block;
+  margin-bottom: 17px;
+  color: #918b91;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.number-card p {
+  max-width: 290px;
+  color: #686268;
+  font-size: 12px;
+}
+
+
+/* ====================================================== */
+/* SECTION 03 - HONEST FIT                                */
+/* ====================================================== */
+
+.fit-section {
+  padding: 72px 0 78px;
+  background: var(--warm-bg);
+}
+
+.fit-title {
+  margin-bottom: 38px;
+  font-size: clamp(38px, 4vw, 56px);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+}
+
+.fit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.fit-card {
+  min-height: 250px;
+  padding: 27px 31px 28px;
+  background: var(--white);
+  border: 1px solid #d5d1d5;
+  border-radius: 16px;
+}
+
+.fit-card h3 {
+  padding-bottom: 17px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #e3dfe3;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.fit-list {
+  list-style: none;
+}
+
+.fit-list li {
+  position: relative;
+  margin-bottom: 11px;
+  padding-left: 25px;
+  color: #696369;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.fit-list li::before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.strong-list li::before {
+  content: "✓";
+  color: #7d8d80;
+}
+
+.poor-list li::before {
+  content: "×";
+  color: #d69b72;
+}
+
+
+/* ====================================================== */
+/* SECTION 03 - METHODOLOGY                               */
+/* ====================================================== */
+
+.methodology-section {
+  padding: 74px 0 88px;
+  background: #faf9fc;
+  border-top: 1px solid #dfdbe2;
+}
+
+.methodology-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: start;
+  gap: 115px;
+}
+
+.methodology-content h2 {
+  margin-bottom: 24px;
+  font-size: clamp(38px, 4vw, 56px);
+  font-weight: 400;
+  line-height: 1.03;
+  letter-spacing: -0.04em;
+}
+
+.methodology-content h2 em {
+  color: var(--purple);
+  font-weight: 400;
+}
+
+.methodology-content > p:last-child {
+  max-width: 560px;
+  color: #696369;
+  font-size: 13px;
+}
+
+.methodology-steps {
+  padding-top: 41px;
+}
+
+.methodology-button {
+  margin-bottom: 24px;
+}
+
+.steps-list {
+  padding: 8px 0 0 18px;
+  border-left: 1px solid #cfc9d2;
+  list-style: none;
+}
+
+.steps-list li {
+  margin-bottom: 9px;
+  color: #797279;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+}
+
+.steps-list li span {
+  display: inline-block;
+  width: 25px;
+  color: #9a949a;
+}
+
+
+
+
+/* ====================================================== */
+/* SECTION 04 - FAQ                                       */
+/* بخش آخری: سوال‌های متداول                              */
+/* ====================================================== */
+
+.faq-section {
+  padding: 83px 0 78px;
+  background: var(--warm-bg);
+}
+
+.faq-title {
+  margin-bottom: 43px;
+  font-size: clamp(40px, 4.3vw, 59px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.faq-list {
+  border-top: 1px solid #cfcacf;
+}
+
+.faq-item {
+  border-bottom: 1px solid #cfcacf;
+}
+
+.faq-question {
+  width: 100%;
+  min-height: 66px;
+  padding: 18px 1px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  color: #2d292d;
+  background: transparent;
+  border: 0;
+
+  text-align: left;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.faq-plus {
+  flex: 0 0 auto;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 24px;
+  height: 24px;
+
+  border: 1px solid #c7c2c7;
+  border-radius: 50%;
+
+  color: #4a454a;
+  background: rgba(255,255,255,0.55);
+
+  font-size: 16px;
+  line-height: 1;
+
+  transition: transform 0.25s ease;
+}
+
+.faq-question[aria-expanded="true"] .faq-plus {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+
+  color: #666066;
+  font-size: 14px;
+
+  transition: grid-template-rows 0.3s ease;
+}
+
+.faq-answer p {
+  overflow: hidden;
+}
+
+.faq-item.is-open .faq-answer {
+  grid-template-rows: 1fr;
+}
+
+.faq-item.is-open .faq-answer p {
+  padding: 0 50px 21px 1px;
+}
+
+
+/* ====================================================== */
+/* SECTION 04 - CTA BANNER                                */
+/* بخش آخری: باکس بنفش دعوت به اقدام                     */
+/* ====================================================== */
+
+.cta-section {
+  padding: 65px 0 94px;
+  background: var(--white);
+}
+
+.cta-banner {
+  position: relative;
+  min-height: 315px;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--white);
+  background:
+    radial-gradient(circle at 10% 100%, rgba(102, 64, 135, 0.95), transparent 52%),
+    linear-gradient(115deg, #68478c 0%, #845fa1 55%, #735191 100%);
+
+  border-radius: 18px;
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 60px 25px;
+  text-align: center;
+}
+
+.cta-content h2 {
+  margin-bottom: 16px;
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.cta-content p {
+  margin-bottom: 28px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 13px;
+}
+
+.cta-button {
+  color: #44354f;
+  background: var(--white);
+  border-color: rgba(255,255,255,0.9);
+}
+
+.cta-button:hover {
+  color: var(--purple);
+  box-shadow: 0 10px 30px rgba(35, 21, 45, 0.18);
+}
+
+/* خط‌های موجی داخل باکس بنفش */
+.cta-wave {
+  position: absolute;
+  left: -5%;
+  width: 110%;
+  height: 90px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 50%;
+  transform: rotate(-2deg);
+}
+
+.wave-one {
+  top: 26px;
+}
+
+.wave-two {
+  top: 122px;
+  transform: rotate(2deg);
+}
+
+.wave-three {
+  top: 220px;
+  transform: rotate(-1deg);
+}
+
+
+/* ====================================================== */
+/* SECTION 04 - FOOTER                                    */
+/* بخش آخری: فوتر صفحه                                   */
+/* ====================================================== */
+
+.site-footer {
+  padding: 55px 0 20px;
+  background: var(--white);
+  border-top: 1px solid #ddd8dd;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr repeat(4, 0.8fr);
+  gap: 52px;
+  padding-bottom: 48px;
+}
+
+.footer-logo {
+  margin-bottom: 16px;
+}
+
+.footer-brand > p {
+  max-width: 240px;
+  margin-bottom: 18px;
+  color: #777177;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.footer-brand address {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  color: #777177;
+  font-size: 10px;
+  font-style: normal;
+  line-height: 1.45;
+}
+
+.social-links {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 29px;
+  height: 29px;
+
+  border: 1px solid #cfcacf;
+  border-radius: 6px;
+
+  color: #484248;
+  font-size: 13px;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.social-links a:hover {
+  color: var(--purple);
+  border-color: var(--purple);
+  transform: translateY(-2px);
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer-column h3 {
+  margin-bottom: 8px;
+  color: #8d878d;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.footer-column a {
+  color: #686268;
+  font-size: 11px;
+}
+
+.footer-column a:hover,
+.footer-brand address a:hover {
+  color: var(--purple);
+}
+
+.footer-bottom {
+  min-height: 54px;
+  padding-top: 18px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+
+  border-top: 1px solid #ddd8dd;
+
+  color: #8e888e;
+  font-size: 9px;
+}
+
+.footer-bottom-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+
+/* ====================================================== */
+/* RESPONSIVE - TABLET                                    */
+/* ====================================================== */
+
+@media (max-width: 1000px) {
+
+  .main-menu {
+    gap: 18px;
+    margin-right: 20px;
+  }
+
+  .hero-layout,
+  .integration-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image {
+    min-height: auto;
+  }
+
+  .hero-image img,
+  .integration-image img {
+    margin-inline: auto;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .why-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .methodology-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .methodology-steps {
+    padding-top: 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-brand {
+    grid-column: span 3;
+  }
+}
+
+
+/* ====================================================== */
+/* RESPONSIVE - MOBILE                                    */
+/* ====================================================== */
+
+@media (max-width: 700px) {
+
+  .container {
+    width: min(calc(100% - 34px), var(--container-width));
+  }
+
+  .site-header {
+    height: auto;
+    padding: 17px 0;
+  }
+
+  .navigation {
+    flex-wrap: wrap;
+  }
+
+  .main-menu {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    gap: 22px;
+    margin: 4px 0 0;
+    padding-bottom: 4px;
+  }
+
+  .main-menu a {
+    white-space: nowrap;
+  }
+
+  .header-button {
+    margin-left: auto;
+  }
+
+  .hero-section,
+  .integration-section {
+    padding: 72px 0;
+  }
+
+  .hero-content h1 {
+    font-size: 49px;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-card:not(:nth-child(3n)) {
+    border-right: 0;
+  }
+
+  .capability-card {
+    border-bottom: 1px solid #d7d3d7;
+  }
+
+  .capability-card:last-child {
+    border-bottom: 0;
+  }
+
+  .numbers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .number-card:not(:last-child) {
+    border-right: 0;
+    border-bottom: 1px solid #d5d1d5;
+  }
+
+  .fit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .large-section-title br,
+  .numbers-title br {
+    display: none;
+  }
+
+  .afghanistan-points {
+    display: grid;
+  }
+
+  .faq-question {
+    min-height: 61px;
+    font-size: 14px;
+  }
+
+  .cta-banner {
+    min-height: 300px;
+  }
+
+  .cta-content h2 {
+    font-size: 42px;
+  }
+
+  .cta-content p br {
+    display: none;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px 24px;
+  }
+
+  .footer-brand {
+    grid-column: span 2;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .footer-bottom-links {
+    justify-content: flex-start;
+  }
+}
